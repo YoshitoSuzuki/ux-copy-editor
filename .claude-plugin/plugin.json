@@ -1,0 +1,14 @@
+{
+  "name": "ux-copy-editor",
+  "version": "1.0.0",
+  "description": "コード内の日本語UI文言を、実際のWebサービス・アプリで使われる自然で短い表現に直す Agent Skill",
+  "author": {
+    "name": "Yoshito Suzuki",
+    "url": "https://yoshito.me"
+  },
+  "homepage": "https://github.com/YoshitoSuzuki/ux-copy-editor",
+  "repository": "https://github.com/YoshitoSuzuki/ux-copy-editor",
+  "license": "MIT",
+  "keywords": ["japanese", "ux-writing", "microcopy", "i18n", "skill"],
+  "skills": "./skills/"
+}

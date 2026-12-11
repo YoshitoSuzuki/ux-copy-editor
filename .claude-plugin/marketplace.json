@@ -1,0 +1,14 @@
+{
+  "name": "ux-copy-editor",
+  "owner": {
+    "name": "Yoshito Suzuki"
+  },
+  "plugins": [
+    {
+      "name": "ux-copy-editor",
+      "source": "./",
+      "description": "コード内の日本語UI文言を、実際のWebサービス・アプリで使われる自然で短い表現に直す Agent Skill",
+      "version": "1.0.0"
+    }
+  ]
+}
